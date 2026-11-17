@@ -1,0 +1,33 @@
+body {
+    margin: 0;
+}
+
+.esittely {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.projektit {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.minusta {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.taidot {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.yhteystiedot {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
