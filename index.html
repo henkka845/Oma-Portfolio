@@ -1,11 +1,11 @@
 <!doctype html>
-<html lang="fi">
+<html lang="fi" data-bs-theme="dark">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="Henrik Kettula, ohjelmistokehittäjäopiskelija Esedussa. Projektit, taidot ja yhteystiedot."
+      content="Henrik Kettula, ohjelmistokehittäjäopiskelija Esedussa. Etsin työharjoittelupaikkaa. Projektit, taidot ja yhteystiedot."
     />
     <title>Henrik Kettula – ohjelmistokehittäjäopiskelija</title>
     <link
@@ -26,10 +26,10 @@
     data-bs-smooth-scroll="true"
     tabindex="0"
   >
-    <nav class="navbar navbar-expand-md navbar-dark bg-dark sticky-top" id="paanavi">
+    <nav class="navbar navbar-expand-md navbar-dark bg-dark fixed-top" id="paanavi">
       <div class="container">
-        <a class="navbar-brand" href="#alku">
-          <span class="merkki"></span> Henrik Kettula
+        <a class="navbar-brand fw-semibold" href="#alku">
+          Henrik Kettula
         </a>
         <button
           class="navbar-toggler"
@@ -44,6 +44,7 @@
         </button>
         <div class="collapse navbar-collapse" id="navbarSupportedContent">
           <ul class="navbar-nav ms-auto">
+            <li class="nav-item d-none"><a class="nav-link" href="#alku" tabindex="-1" aria-hidden="true">Alku</a></li>
             <li class="nav-item"><a class="nav-link" href="#esittely">Esittely</a></li>
             <li class="nav-item"><a class="nav-link" href="#projektit">Projektit</a></li>
             <li class="nav-item"><a class="nav-link" href="#minusta">Minusta</a></li>
@@ -58,10 +59,14 @@
       <div class="container">
         <h1>Henrik Kettula</h1>
         <p class="lead">
-          Ohjelmistokehittäjäopiskelija Esedussa. Etsin työharjoittelupaikkaa.
+          Ohjelmistokehittäjäopiskelija Esedussa. Etsin työharjoittelupaikkaa
+          ohjelmistokehityksestä.
         </p>
-        <a class="btn btn-dark" href="#projektit">Katso projektit</a>
-        <a class="btn btn-outline-dark" href="#yhteystiedot">Ota yhteyttä</a>
+        <p class="text-body-secondary">
+          Työkaluja: Python, HTML, CSS, Git ja GitHub
+        </p>
+        <a class="btn btn-outline-light" href="#projektit">Katso projektit</a>
+        <a class="btn btn-outline-light" href="#yhteystiedot">Ota yhteyttä</a>
       </div>
     </header>
 
@@ -83,39 +88,53 @@
 
       <section class="container" id="projektit">
         <h2>Projektit</h2>
-        <div class="row row-cols-1 row-cols-md-3 g-4">
 
-          <!-- Kortti 1: Laivanupotus -->
-          <div class="col">
-            <div class="card h-100 projektikortti">
-              <img src="laivanupotus.png" class="card-img-top" alt="Laivanupotus-peli terminaalissa" />
-              <div class="card-body">
-                <h3 class="card-title h5">Laivanupotus</h3>
-                <p class="card-text">
-                  Kahden hengen ryhmätyönä tehty laivanupotuspeli Pythonilla.
-                  Peliä pelataan komentorivillä tietokonetta vastaan.
-                </p>
-                <p class="card-text">
-                  <strong>Minun osuuteni:</strong> tiedostojen käsittely (JSON
-                  ja CSV), pelin ohjeet, valikko ja suunnitelma.
-                </p>
-                <div class="d-flex flex-wrap gap-1">
-                  <span class="badge text-bg-secondary">Python</span>
-                  <span class="badge text-bg-secondary">JSON</span>
-                  <span class="badge text-bg-secondary">CSV</span>
-                  <span class="badge text-bg-secondary">Git</span>
-                </div>
+        <div class="d-grid gap-4">
+          <div class="card projektikortti">
+            <div class="row g-0">
+              <div class="col-md-5">
+                <img src="laivanupotus.png" alt="Laivanupotus-peli terminaalissa" />
               </div>
-              <div class="card-footer bg-transparent border-0 pb-3">
-                <a href="https://github.com/M8745/Laivanupotus_peliprojekti_2026"
-                   class="btn btn-dark btn-sm" target="_blank" rel="noopener noreferrer">
-                  <i class="bi bi-github" aria-hidden="true"></i> Katso GitHubissa
-                </a>
+              <div class="col-md-7">
+                <div class="card-body">
+                  <h3 class="card-title h4">Laivanupotus</h3>
+                  <p class="text-body-secondary small">Ryhmätyö, kaksi tekijää</p>
+                  <p class="card-text">
+                    Komentorivillä pelattava laivanupotuspeli Pythonilla, jossa
+                    pelaaja ja tietokone ampuvat vuorotellen toistensa lautoja.
+                  </p>
+                  <p class="card-text">
+                    Ohjelma on jaettu moduuleihin: pelilauta, pelin kulku,
+                    valikko ja tiedostojen käsittely. Laudan koko ja laivat
+                    luetaan JSON-tiedostosta, ja pelien tulokset tallentuvat
+                    CSV-tiedostoon, josta ne voi katsoa valikosta.
+                  </p>
+                  <p class="card-text">
+                    <strong>Minun osuuteni:</strong> tiedostojen käsittely (JSON
+                    ja CSV), pelin ohjeet, valikko ja suunnitelma. Työskentelimme
+                    Gitillä ja GitHubilla.
+                  </p>
+                  <div class="d-flex flex-wrap gap-1 mb-3">
+                    <span class="badge text-bg-secondary">Python</span>
+                    <span class="badge text-bg-secondary">JSON</span>
+                    <span class="badge text-bg-secondary">CSV</span>
+                    <span class="badge text-bg-secondary">Git</span>
+                  </div>
+                  <a href="https://github.com/M8745/Laivanupotus_peliprojekti_2026"
+                     class="btn btn-outline-light btn-sm" target="_blank" rel="noopener noreferrer">
+                    <i class="bi bi-github" aria-hidden="true"></i> Katso GitHubissa
+                  </a>
+                </div>
               </div>
             </div>
           </div>
 
         </div>
+
+        <p class="mt-4">
+          Muut harjoitustyöni löytyvät
+          <a href="https://github.com/henkka845" target="_blank" rel="noopener noreferrer">GitHub-profiilistani</a>.
+        </p>
       </section>
 
       <section class="container" id="minusta">
@@ -140,30 +159,39 @@
 
       <section class="container" id="taidot">
         <h2>Taidot</h2>
+        <p>
+          Käytännössä: Pythonilla olen tehnyt moduuleja sekä JSON- ja
+          CSV-tiedostojen käsittelyä, ja Gitillä ja GitHubilla olen työskennellyt
+          tiimissä.
+        </p>
 
         <h3 class="h6 text-body-secondary">Perusteet hallussa</h3>
         <div class="d-flex flex-wrap gap-2 mb-4">
-          <span class="badge text-bg-light border fw-normal">HTML</span>
-          <span class="badge text-bg-light border fw-normal">CSS</span>
-          <span class="badge text-bg-light border fw-normal">Python</span>
-          <span class="badge text-bg-light border fw-normal">Linux (komentorivi)</span>
+          <span class="badge text-bg-dark border fw-normal">HTML</span>
+          <span class="badge text-bg-dark border fw-normal">CSS</span>
+          <span class="badge text-bg-dark border fw-normal">Python</span>
+          <span class="badge text-bg-dark border fw-normal">Git</span>
+          <span class="badge text-bg-dark border fw-normal">GitHub</span>
+          <span class="badge text-bg-dark border fw-normal">Linux (komentorivi)</span>
         </div>
 
         <h3 class="h6 text-body-secondary">Tutustunut</h3>
         <div class="d-flex flex-wrap gap-2 mb-4">
-          <span class="badge text-bg-light border fw-normal">Bootstrap</span>
-          <span class="badge text-bg-light border fw-normal">GitHub</span>
-          <span class="badge text-bg-light border fw-normal">Git</span>
+          <span class="badge text-bg-dark border fw-normal">Bootstrap</span>
         </div>
 
         <h3 class="h6 text-body-secondary">Haluan oppia</h3>
         <div class="d-flex flex-wrap gap-2">
-          <span class="badge text-bg-light border fw-normal">Visuaaliset nettisivut</span>
+          <span class="badge text-bg-dark border fw-normal">JavaScript</span>
         </div>
       </section>
 
       <section class="container" id="yhteystiedot">
         <h2>Yhteystiedot</h2>
+        <p>
+          Lähetä viestiä, jos sinulla on harjoittelupaikka tarjolla tai
+          kysyttävää projekteistani.
+        </p>
         <a
           href="https://github.com/henkka845"
           class="card text-decoration-none text-body"
@@ -184,11 +212,31 @@
         </a>
       </section>
     </main>
-
-    <footer class="container py-4 text-body-secondary small">
-      Henrik Kettula, 2026
-    </footer>
-
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+      const navLinkit = document.querySelectorAll("#paanavi .nav-link");
+      window.addEventListener(
+        "scroll",
+        () => {
+          const pohjassa =
+            window.innerHeight + window.scrollY >=
+            document.documentElement.scrollHeight - 2;
+          if (pohjassa) {
+            navLinkit.forEach((l) =>
+              l.classList.toggle("active", l.getAttribute("href") === "#yhteystiedot")
+            );
+          }
+        },
+        { passive: true }
+      );
+      const valikko = document.getElementById("navbarSupportedContent");
+      navLinkit.forEach((l) =>
+        l.addEventListener("click", () => {
+          if (valikko.classList.contains("show")) {
+            bootstrap.Collapse.getOrCreateInstance(valikko).hide();
+          }
+        })
+      );
+    </script>
   </body>
 </html>

@@ -1,7 +1,37 @@
+:root {
+  --bs-body-bg: #2d2f30;
+  --bs-body-bg-rgb: 45, 47, 48;
+}
 
+body {
+  padding-top: 57px;
+}
 
 html {
-  scroll-padding-top: 4rem; 
+  scroll-padding-top: 4rem;
+}
+
+.navbar {
+  --bs-navbar-color: rgba(255, 255, 255, 0.75);
+  --bs-navbar-hover-color: #fff;
+  --bs-navbar-active-color: #fff;
+  border-bottom: 1px solid #494c4e;
+}
+
+@media (min-width: 768px) {
+  .navbar .nav-link {
+    padding-inline: 0.75rem;
+    border-bottom: 2px solid transparent;
+    transition: border-color 0.15s;
+  }
+
+  .navbar .nav-link:hover {
+    border-bottom-color: #6c757d;
+  }
+
+  .navbar .nav-link.active {
+    border-bottom-color: #ffffff;
+  }
 }
 
 section {
@@ -25,22 +55,30 @@ h2 {
   margin-bottom: 1.25rem;
 }
 
-
-
 .hero {
   padding: 5rem 0 2rem;
 }
 
 .hero .lead {
   max-width: 36rem;
-  margin-bottom: 1.5rem;
-  color: #495057;
+  margin-bottom: 0.5rem;
 }
 
-.projektikortti .card-img-top {
-  height: 180px;
-  object-fit: cover;
-  object-position: top;
+.card {
+  --bs-card-bg: #383b3d;
+  --bs-card-border-color: #494c4e;
+}
+
+.projektikortti {
+  overflow: hidden;
+}
+
+.projektikortti img {
+  width: 100%;
+  height: 100%;
+  min-height: 200px;
+  object-fit: contain;
+  background: #0c0c0c;
 }
 
 .projektikortti,
@@ -50,11 +88,15 @@ a.card {
 
 .projektikortti:hover,
 a.card:hover {
-  border-color: #2ea043;
-  box-shadow: 0 0.25rem 0.75rem rgba(0, 0, 0, 0.08);
+  border-color: #ffffff;
+  box-shadow: 0 0.25rem 0.75rem rgba(0, 0, 0, 0.35);
 }
 
 #yhteystiedot a.card {
   max-width: 28rem;
   margin-bottom: 0.75rem;
+}
+
+main {
+  padding-bottom: 3rem;
 }
